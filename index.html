@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>きょうのきもち </title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <h1> きょうのきもち </h1>
+    <p>毎日の気持ちを、記録しよう！</p>
+  </header>
+
+  <main>
+
+    <!-- 今日の日付 -->
+    <section class="date-area">
+      <p>Today's Date</p>
+      <h2 id="today"></h2>
+    </section>
+
+    <!-- 気分の記録 -->
+    <section class="record-area">
+      <h2> 今日の気分は？ </h2>
+      <p>今の気持ちに近い絵文字を選んでね！</p>
+
+      <div class="emoji-list">
+        <button class="emoji" data-mood="最高！">🥰</button>
+        <button class="emoji" data-mood="楽しい！">😆</button>
+        <button class="emoji" data-mood="普通">😊</button>
+        <button class="emoji" data-mood="悲しい">🥲</button>
+        <button class="emoji" data-mood="疲れた">😴</button>
+        <button class="emoji" data-mood="イライラ">😡</button>
+      </div>
+
+      <p id="selected-mood">まだ気分が選ばれていません</p>
+
+      <!-- コメント入力 -->
+      <h3>今日のできごと ✏️</h3>
+      <textarea id="comment"
+        placeholder="今日はどんな一日だった？"></textarea>
+
+      <button id="save-btn">記録する </button>
+
+      <p id="message"></p>
+    </section>
+
+    <!-- 今日までの記録 -->
+    <section class="history-area">
+      <h2> これまでの記録 </h2>
+      <div id="history-list"></div>
+    </section>
+
+    <!-- カレンダー -->
+    <section class="calendar-area">
+      <h2> 気分カレンダー </h2>
+
+      <div class="calendar-header">
+        <button id="prev-month">◀</button>
+        <h3 id="calendar-title"></h3>
+        <button id="next-month">▶</button>
+      </div>
+
+      <div class="calendar" id="calendar"></div>
+
+      <p class="calendar-note">
+        日付をクリックすると、その日の記録を確認できるよ 
+      </p>
+
+      <div id="calendar-detail"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 きょうのきもち </p>
+  </footer>
+
+</body>
+</html>
